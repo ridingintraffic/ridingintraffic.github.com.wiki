@@ -1,3 +1,6 @@
+# hardware  
+## soldering  
+
 |Solder temps:| | 
 | ------------- | ------------- |
 |through hole general| 330-350c|
