@@ -1,5 +1,4 @@
-# hardware  
-## soldering  
+# soldering  
 
 |Solder temps:| | 
 | ------------- | ------------- |
