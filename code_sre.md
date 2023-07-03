@@ -1,8 +1,9 @@
-# code and sre  
+
 
 ## git repo mirroring  
 I needed a way to mirror a repo so that every time i pushed a new commit to one, it would go to the other. Pretty simple and straight forward. A little google later and I have a github action that will do it for me and then ignore the job once it lands. Otherwise the mirror workflow firees on the destination again.
-`name: Mirroring
+```
+name: Mirroring
 
 on: [push, delete]
 
@@ -19,4 +20,5 @@ jobs:
           target_repo_url:
             git@github.com:other-user/other-repo-wiki.git
           ssh_private_key:                              # <-- use 'secrets' to pass credential information.
-            ${{ secrets.YOUR_SSH_PRIVATE_KEY }}`
+            ${{ secrets.YOUR_SSH_PRIVATE_KEY }}
+```
