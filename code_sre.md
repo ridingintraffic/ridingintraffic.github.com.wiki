@@ -20,3 +20,7 @@ jobs:
           ssh_private_key:                              # <-- use 'secrets' to pass credential information.
             ${{ secrets.YOUR_SSH_PRIVATE_KEY }}
 ```
+
+# resolving merge conflicts  
+there are a million ways to do this.   
+https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line
