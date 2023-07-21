@@ -30,6 +30,11 @@ rg pattern -g '!dir1/' -g '!dir2/'
 ```
 
 # jq
+## useful jq snippets  
+select  
+```
+jq -r --arg image_name "_something" ' .[] | select( .value | endswith($image_name))| .value' 
+```
 
 ## using jq with terraform
 taking a terraform plan and outputting only the things that will change on the plan.   such as only the resource names.  
