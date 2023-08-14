@@ -15,7 +15,7 @@ Overwriting this is more involved that just resetting it.  You need to detect th
 ```
 
 
-# open source keycaps stl/designs
+# oss keycaps stl and designs
 
 [https://github.com/ridingintraffic/DES-spru](https://github.com/ridingintraffic/DES-spru)
 [https://github.com/AlaaSaadAbdo/DES-spru](https://github.com/AlaaSaadAbdo/DES-spru)
