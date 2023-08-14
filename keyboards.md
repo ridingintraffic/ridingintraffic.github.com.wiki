@@ -14,19 +14,6 @@ Overwriting this is more involved that just resetting it.  You need to detect th
     #define MASTER_LEFT
 ```
 
-
-# oss keycaps stl and designs
-
-[https://github.com/ridingintraffic/DES-spru](https://github.com/ridingintraffic/DES-spru)
-[https://github.com/AlaaSaadAbdo/DES-spru](https://github.com/AlaaSaadAbdo/DES-spru)
-
-[https://github.com/sporkus/PseudoMakeMeKeyCapProfiles](https://github.com/sporkus/PseudoMakeMeKeyCapProfiles)
-[https://github.com/pseudoku/PseudoMakeMeKeyCapProfiles](https://github.com/pseudoku/PseudoMakeMeKeyCapProfiles)
-[https://github.com/madebyperce/shelby-min-mx-keycaps](https://github.com/madebyperce/shelby-min-mx-keycaps)
-[https://github.com/levpopov/LPX](https://github.com/levpopov/LPX)
-[CSL tall choc]https://www.thingiverse.com/thing:4862025)
-
-
 ## qmk rp2040  
 During  the past 2 years if you had not noticed, there has been a chip shortage. Namely the atmega 32u4 chips that power the elite-c and pro micros microcontrollers that are at the centers of custom keyboards.   It just so happened that during this time raspberry pi developed a microcontroller of their own.
 This is known as the rp2040.
@@ -75,3 +62,14 @@ https://github.com/urob/zmk-nodefree-config
 https://github.com/urob/zmk-config/tree/main/config
 
  
+# oss keycaps stl and designs
+
+[https://github.com/ridingintraffic/DES-spru](https://github.com/ridingintraffic/DES-spru)
+[https://github.com/AlaaSaadAbdo/DES-spru](https://github.com/AlaaSaadAbdo/DES-spru)
+
+[https://github.com/sporkus/PseudoMakeMeKeyCapProfiles](https://github.com/sporkus/PseudoMakeMeKeyCapProfiles)
+[https://github.com/pseudoku/PseudoMakeMeKeyCapProfiles](https://github.com/pseudoku/PseudoMakeMeKeyCapProfiles)
+[https://github.com/madebyperce/shelby-min-mx-keycaps](https://github.com/madebyperce/shelby-min-mx-keycaps)
+[https://github.com/levpopov/LPX](https://github.com/levpopov/LPX)
+[CSL tall choc]https://www.thingiverse.com/thing:4862025)
+
