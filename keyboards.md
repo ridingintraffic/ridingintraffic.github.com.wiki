@@ -14,6 +14,8 @@ Overwriting this is more involved that just resetting it.  You need to detect th
     #define MASTER_LEFT
 ```
 
+***
+
 ## qmk rp2040  
 During  the past 2 years if you had not noticed, there has been a chip shortage. Namely the atmega 32u4 chips that power the elite-c and pro micros microcontrollers that are at the centers of custom keyboards.   It just so happened that during this time raspberry pi developed a microcontroller of their own.
 This is known as the rp2040.
@@ -52,6 +54,8 @@ $ make crkbd:default CONVERT_TO=kb2040
 When it is completed we will be left with a u2f file back in the root of the qmk_firmware folder, this is courtesy of the script and its volume mounts from above.
 Then set the 2040 into bootloader mode and copy the u2f to its proper home and have fun!
 
+***
+
 # zmk  
 ## ways to handle wrappers
 
@@ -61,6 +65,7 @@ https://github.com/urob/zmk-nodefree-config
 
 https://github.com/urob/zmk-config/tree/main/config
 
+***
  
 # oss keycaps stl and designs
 
