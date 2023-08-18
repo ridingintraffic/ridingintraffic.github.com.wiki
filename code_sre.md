@@ -40,11 +40,11 @@ https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addres
 ## terraform targeting   
 Yes you are supposed to never use a targeted plan and apply in terraform becuase it is the violation of the Infra as code creed.   But you know what sometimes you just gotta do a thing and get it done. Then you never want to remember your shame and as a result you go and forget how to do that thing.   so here it is 
 
-
+**plan**
 ```
  terraform  plan -target="aws_appautoscaling_scheduled_action.app_scheduled_down" -target="aws_appautoscaling_scheduled_action.app_scheduled_up" input=false -compact-warnings -out plan-dev.tfplan
 ```
-apply  
+**apply**  
 ```
 terraform  apply -target="aws_appautoscaling_scheduled_action.app_scheduled_down" -target="aws_appautoscaling_scheduled_action.app_scheduled_up" 
 ```
