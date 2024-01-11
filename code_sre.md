@@ -67,7 +67,29 @@ then if you access something that doesn't exist   you will get a nice `None` bac
 None
 ```
 hurray safe handling hey
+## List of dictionaries
+### removing a dictionary for a list 
+iterate through a list and then find that list as a value to a given key.  
+remove that dictionary entry from the list.  
+```
+EXCLUDED_VENDOR=["this", "that", "the other"]
+all_tenants=[
+    {"slug":"this"},
+    {"slug":"something"},
+    {"slug":"something_else"}
+    ]
+for EXCLUDED_VENDOR in EXCLUDED_VENDORS:
+    index = None
+    for i, tenant in enumerate(all_tenants):
+        if tenant.get("slug") == EXCLUDED_VENDOR:
+            index = i
+            break
+    if index is not None:
+        all_tenants.pop(index)
 
+    for tenant in all_tenants:
+        print(tenant.get("slug"))
+```
 ## base64 user auth in requests  
 use the base64 for the first header and then reuse the bearer token that you get back.
 ``` 
