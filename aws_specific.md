@@ -12,6 +12,7 @@ aws \
 ``` 
 
 ## trigger cloudwatch alarm
+```
 aws cloudwatch set-alarm-state --alarm-name "test-alarm" --state-value ALARM --state-reason "testing purposes" 
 ```
 
