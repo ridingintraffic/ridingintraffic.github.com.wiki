@@ -71,7 +71,8 @@ locals {
   region        = data.aws_region.current.name
   partition     = data.aws_partition.current.partition
   default_tags  = data.aws_default_tags.current.tags
-}```
+}
+```
 
 # python 
 
