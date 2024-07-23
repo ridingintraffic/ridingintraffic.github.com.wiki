@@ -71,3 +71,10 @@ sns add-permission --label lambda-access --aws-account-id 000000000000 \
 ```
 aws events put-events --entries file://root_login.json 
 ```
+
+## service discovery delete  
+```
+aws servicediscovery list-instances --service-id srv-somesha
+aws servicediscovery deregister-instance --service-id srv-somesha --instance-id someinstanceid
+aws servicediscovery deregister-instance --service-id srv-somesha --instance-id someinstanceid
+```
