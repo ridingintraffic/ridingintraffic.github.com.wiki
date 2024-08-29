@@ -80,6 +80,10 @@ locals {
 python3 -m venv path/to/venv
 source path/to/venv/bin/activate
 python3 -m pip install xyz 
+
+python3 -m venv $PWD
+source $PWD/bin/activate
+python3 -m pip install 
 ```
 ## Accessing Dictionaries
 Getting dictionaries back from a http endpoint usually results in a mess of objects.   Dealing with this in python can be a challenge of `ValueError` exceptions.   so what is the easiest  way to handle this?    a nested get.   if the object looks like  
