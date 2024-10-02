@@ -85,6 +85,13 @@ python3 -m venv $PWD
 source $PWD/bin/activate
 python3 -m pip install 
 ```
+## URL encoding strings
+```
+>>> import urllib.parse
+>>> query = 'Hellö Wörld@Python'
+>>> urllib.parse.quote(query)
+'Hell%C3%B6%20W%C3%B6rld%40Python'
+```
 ## Accessing Dictionaries
 Getting dictionaries back from a http endpoint usually results in a mess of objects.   Dealing with this in python can be a challenge of `ValueError` exceptions.   so what is the easiest  way to handle this?    a nested get.   if the object looks like  
 ```
