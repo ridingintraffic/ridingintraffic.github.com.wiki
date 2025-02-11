@@ -1,5 +1,5 @@
 # bash
-want a date/timestap that is in the past?
+want a date/timestap that is in the past?  
 4 hours ago    
 ```date -u -v-4H '+%Y-%m-%dT%H:%M:%S'```
 
