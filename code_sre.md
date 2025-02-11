@@ -1,3 +1,15 @@
+# bash
+want a date/timestap that is in the past?
+4 hours ago    
+```date -u -v-4H '+%Y-%m-%dT%H:%M:%S'```
+
+1 day ago  
+```date -u -v-1d '+%Y-%m-%dT%H:%M:%S'```
+
+1 month ago  
+```date -u -v-1m '+%Y-%m-%dT%H:%M:%S'```
+
+
 # git  
 ## rebase feature branch  
 while you are on the feature branch
