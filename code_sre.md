@@ -1,4 +1,5 @@
 # bash
+## timestamps because time sucks  
 want a date/timestamp that is in the past?  
 4 hours ago    
 ```date -u -v-4H '+%Y-%m-%dT%H:%M:%S'```
