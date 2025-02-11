@@ -1,16 +1,25 @@
 # bash
 ## timestamps because time sucks  
 want a date/timestamp that is in the past?  
-4 hours ago    
-```date -u -v-4H '+%Y-%m-%dT%H:%M:%S'```
-
-1 day ago  
+utc 4 hours ago    
+```date -u -v-4H '+%Y-%m-%dT%H:%M:%S'```  
+local time 4 hours ago  
+```date -v-4H '+%Y-%m-%dT%H:%M:%S```  
+utc 1 day ago  
 ```date -u -v-1d '+%Y-%m-%dT%H:%M:%S'```
+local time 1 day ago  
+```date -v-1d '+%Y-%m-%dT%H:%M:%S'```
 
-1 month ago  
-```date -u -v-1m '+%Y-%m-%dT%H:%M:%S'```
+utc 1 month ago  
+```date -u -v-1m '+%Y-%m-%dT%H:%M:%S'```  
+local time 1 month ago  
+```date -v-1m '+%Y-%m-%dT%H:%M:%S'```  
 
-
+Then there are different formats too 
+```
+date -u -v-2H '+%Y-%m-%dT%H:%M:%S%z'	UTC minus 2 hours (+0000)	               2025-02-11T12:30:45+0000
+date -v-2H '+%Y-%m-%dT%H:%M:%S%z'	Local time minus 2 hours with local offset	2025-02-11T08:30:45-0600
+```
 # git  
 ## rebase feature branch  
 while you are on the feature branch
