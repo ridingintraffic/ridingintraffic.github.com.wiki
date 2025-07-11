@@ -1,5 +1,11 @@
+
 # aws cli resource commands  
 sometimes you just need to have things crated and done in the cli.
+
+## read ec2 userdata directly 
+```
+aws ec2 describe-instance-attribute --instance-id i-0f9ef7d44337c6491 \--attribute userData --query "UserData.Value" --output text | base64 -d | gunzip >> userdata.sh
+```
 
 ## create cloudwatch alarm  
 ```
