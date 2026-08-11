@@ -35,6 +35,8 @@ select
 ```
 jq -r --arg image_name "_something" ' .[] | select( .value | endswith($image_name))| .value' 
 ```
+## jq with field names that have `-` in them
+jq -Rr 'fromjson? | ."tenant-id" '
 
 ## using jq with terraform
 taking a terraform plan and outputting only the things that will change on the plan.   such as only the resource names.  
